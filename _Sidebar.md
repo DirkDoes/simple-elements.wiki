@@ -1,0 +1,34 @@
+# Simple Elements
+
+- [Home](Home)
+- [Live showcase](https://dirkdoes.github.io/simple-elements/)
+
+## Foundations
+
+- [Icon](icon)
+- [Text](text)
+- [Title](title)
+- [Card](card)
+- [Sidebar](sidebar)
+
+## Forms
+
+- [Input](input)
+- [Checkbox](checkbox)
+- [Radio](radio)
+- [Switch](switch)
+- [Range](range)
+- [Select](select)
+- [Phone input](phone-input)
+- [File upload](file-upload)
+
+## Actions and feedback
+
+- [Button](button)
+- [Split button](split-button)
+- [File row](file-row)
+- [Tooltip](tooltip)
+- [Menu](menu)
+- [Profile](profile)
+- [Modal](modal)
+- [Drawer](drawer)
