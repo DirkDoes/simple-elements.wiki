@@ -10,6 +10,9 @@
 - [Title](title)
 - [Card](card)
 - [Sidebar](sidebar)
+- [Code](code)
+- [Blockquote](blockquote)
+- [Markdown](markdown)
 
 ## Forms
 
@@ -21,6 +24,8 @@
 - [Select](select)
 - [Phone input](phone-input)
 - [File upload](file-upload)
+- [Code editor](code-editor)
+- [WYSIWYG](wysiwyg)
 
 ## Actions and feedback
 
@@ -32,3 +37,4 @@
 - [Profile](profile)
 - [Modal](modal)
 - [Drawer](drawer)
+- [Badge](badge)
