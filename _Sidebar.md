@@ -1,7 +1,7 @@
 # Simple Elements
 
 - [Home](Home)
-- [Live showcase](https://dirkdoes.github.io/simple-elements/)
+- [Live showcase](https://dirkdoes.github.io/simple-elements/examples/)
 
 ## Foundations
 
@@ -9,7 +9,6 @@
 - [Text](text)
 - [Title](title)
 - [Card](card)
-- [Sidebar](sidebar)
 - [Code](code)
 - [Blockquote](blockquote)
 - [Markdown](markdown)
@@ -19,7 +18,6 @@
 - [Input](input)
 - [Checkbox](checkbox)
 - [Radio](radio)
-- [Switch](switch)
 - [Range](range)
 - [Select](select)
 - [Phone input](phone-input)
@@ -41,6 +39,26 @@
 - [Modal](modal)
 - [Drawer](drawer)
 - [Badge](badge)
+- [Empty state](empty-state)
+
+## Page layout
+
+- [Sidebar](sidebar)
+- [Sidebar header](sidebar-header)
+- [Sidebar body](sidebar-body)
+- [Sidebar footer](sidebar-footer)
+- [Sidebar brand](sidebar-brand)
+- [Sidebar section](sidebar-section)
+- [Sidebar button](sidebar-button)
+- [Sidebar group](sidebar-group)
+- [Top bar](topbar)
+- [Top bar start](topbar-start)
+- [Top bar body](topbar-body)
+- [Top bar end](topbar-end)
+
+## Patterns
+
+- [Page layout](page-layout)
 
 ## Data display
 
