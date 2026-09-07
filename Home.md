@@ -1,9 +1,56 @@
 # Simple Elements
 
-Framework-free Web Components built with vanilla JavaScript and Tailwind CSS.
+Install directly from GitHub:
 
-- [Live showcase](https://dirkdoes.github.io/simple-elements/)
-- [Repository](https://github.com/DirkDoes/simple-elements)
-- Install: `npm install github:DirkDoes/simple-elements`
+```sh
+npm install github:DirkDoes/simple-elements
+```
 
-The component API pages are maintained from the repository's `docs/` directory.
+Then import `simple-elements` and its precompiled `simple-elements/styles.css`, and use the elements in ordinary HTML. The CSS is built with Tailwind, but consuming applications need no Tailwind configuration. Set `data-theme="light"` or `data-theme="dark"` on `<html>`.
+
+## Foundations
+
+- [Icon](icon.md)
+- [Text](text.md)
+- [Title](title.md)
+- [Card](card.md)
+- [Sidebar](sidebar.md)
+- [Code](code.md)
+- [Blockquote](blockquote.md)
+- [Markdown](markdown.md)
+
+## Forms
+
+- [Input](input.md)
+- [Checkbox](checkbox.md)
+- [Radio](radio.md)
+- [Range](range.md)
+- [Select](select.md)
+- [Phone input](phone-input.md)
+- [File upload](file-upload.md)
+- [Code editor](code-editor.md)
+- [WYSIWYG](wysiwyg.md)
+- [Date picker](date-picker.md)
+- [Date and time picker](datetime-picker.md)
+- [Time picker](time-picker.md)
+
+## Actions and feedback
+
+- [Button](button.md)
+- [Split button](split-button.md)
+- [File row](file-row.md)
+- [Tooltip](tooltip.md)
+- [Menu](menu.md)
+- [Profile](profile.md)
+- [Modal](modal.md)
+- [Drawer](drawer.md)
+- [Badge](badge.md)
+
+## Data display
+
+- [List](list.md)
+- [List header](list-header.md)
+- [List row](list-row.md)
+- [Table](table.md)
+
+Browse the page-like component sections in [`examples/index.html`](../examples/index.html).
