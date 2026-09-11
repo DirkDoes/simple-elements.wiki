@@ -8,6 +8,10 @@ npm install github:DirkDoes/simple-elements
 
 Then import `simple-elements` and its precompiled `simple-elements/styles.css`, and use the elements in ordinary HTML. The CSS is built with Tailwind, but consuming applications need no Tailwind configuration. Set `data-theme="light"` or `data-theme="dark"` on `<html>`.
 
+## Theming
+
+- [Brand theme](theme.md)
+
 ## Foundations
 
 - [Icon](icon.md)
@@ -29,6 +33,7 @@ Then import `simple-elements` and its precompiled `simple-elements/styles.css`, 
 - [File upload](file-upload.md)
 - [Code editor](code-editor.md)
 - [WYSIWYG](wysiwyg.md)
+- [Color picker](color-picker.md)
 - [Date picker](date-picker.md)
 - [Date and time picker](datetime-picker.md)
 - [Time picker](time-picker.md)
@@ -43,26 +48,26 @@ Then import `simple-elements` and its precompiled `simple-elements/styles.css`, 
 - [Profile](profile.md)
 - [Modal](modal.md)
 - [Drawer](drawer.md)
+- [Chat message](chat-message.md)
+- [Chat context](chat-context.md)
+- [Thought train](thought-train.md)
 - [Badge](badge.md)
 - [Empty state](empty-state.md)
 
 ## Navigation
 
-- [Sidebar header](sidebar-header.md)
-- [Sidebar body](sidebar-body.md)
-- [Sidebar footer](sidebar-footer.md)
-- [Sidebar brand](sidebar-brand.md)
-- [Sidebar section](sidebar-section.md)
+- [Sidebar](sidebar.md)
+- [Sidebar toggle](sidebar-toggle.md)
+- [Layout brand](layout-brand.md)
+- [Sidebar chapter](sidebar-chapter.md)
 - [Sidebar button](sidebar-button.md)
 - [Sidebar group](sidebar-group.md)
 - [Top bar](topbar.md)
-- [Top bar start](topbar-start.md)
-- [Top bar body](topbar-body.md)
-- [Top bar end](topbar-end.md)
 
 ## Patterns
 
 - [Page layout](page-layout.md)
+- [Chats](chats.md)
 
 ## Data display
 

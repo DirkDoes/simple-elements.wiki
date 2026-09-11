@@ -13,6 +13,10 @@
 - [Blockquote](blockquote)
 - [Markdown](markdown)
 
+## Theming
+
+- [Brand theme](theme)
+
 ## Forms
 
 - [Input](input)
@@ -24,6 +28,7 @@
 - [File upload](file-upload)
 - [Code editor](code-editor)
 - [WYSIWYG](wysiwyg)
+- [Color picker](color-picker)
 - [Date picker](date-picker)
 - [Date and time picker](datetime-picker)
 - [Time picker](time-picker)
@@ -38,27 +43,26 @@
 - [Profile](profile)
 - [Modal](modal)
 - [Drawer](drawer)
+- [Chat message](chat-message)
+- [Chat context](chat-context)
+- [Thought train](thought-train)
 - [Badge](badge)
 - [Empty state](empty-state)
 
-## Page layout
+## Navigation
 
 - [Sidebar](sidebar)
-- [Sidebar header](sidebar-header)
-- [Sidebar body](sidebar-body)
-- [Sidebar footer](sidebar-footer)
-- [Sidebar brand](sidebar-brand)
-- [Sidebar section](sidebar-section)
+- [Sidebar toggle](sidebar-toggle)
+- [Layout brand](layout-brand)
+- [Sidebar chapter](sidebar-chapter)
 - [Sidebar button](sidebar-button)
 - [Sidebar group](sidebar-group)
 - [Top bar](topbar)
-- [Top bar start](topbar-start)
-- [Top bar body](topbar-body)
-- [Top bar end](topbar-end)
 
 ## Patterns
 
 - [Page layout](page-layout)
+- [Chats](chats)
 
 ## Data display
 
