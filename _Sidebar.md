@@ -7,8 +7,11 @@
 
 - [Icon](icon)
 - [Text](text)
+- [Theme switch](theme-switch)
 - [Title](title)
 - [Card](card)
+- [Project card](project-card)
+- [Folder card](folder-card)
 - [Code](code)
 - [Blockquote](blockquote)
 - [Markdown](markdown)
@@ -23,6 +26,7 @@
 - [Checkbox](checkbox)
 - [Radio](radio)
 - [Range](range)
+- [Segmented control](segmented-control)
 - [Select](select)
 - [Phone input](phone-input)
 - [File upload](file-upload)
@@ -37,12 +41,13 @@
 
 - [Button](button)
 - [Split button](split-button)
-- [File row](file-row)
+- [File card](file-card)
 - [Tooltip](tooltip)
 - [Menu](menu)
 - [Profile](profile)
 - [Modal](modal)
 - [Drawer](drawer)
+- [Toast](toast)
 - [Chat message](chat-message)
 - [Chat context](chat-context)
 - [Thought train](thought-train)
@@ -63,10 +68,12 @@
 
 - [Page layout](page-layout)
 - [Chats](chats)
+- [File system](file-system)
+- [Forms](forms)
 
 ## Data display
 
-- [List](list)
+- [Collection](collection)
 - [List header](list-header)
 - [List row](list-row)
-- [Table](table)
+- [Tree item](tree-item)
