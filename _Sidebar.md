@@ -18,7 +18,7 @@
 
 ## Theming
 
-- [Brand theme](theme)
+- [Themes and brand colors](theme)
 
 ## Forms
 
