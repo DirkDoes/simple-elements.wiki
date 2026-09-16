@@ -53,6 +53,7 @@
 - [Thought train](thought-train)
 - [Badge](badge)
 - [Empty state](empty-state)
+- [Empty illustration](empty-illustration)
 
 ## Navigation
 

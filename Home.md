@@ -14,91 +14,92 @@ Studio and Edge are optional visual themes, each with light and dark modes. Impo
 
 ## Theming
 
-- [Visual themes, color modes, and brand colors](theme.md)
+- [Visual themes, color modes, and brand colors](theme)
 
-Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon.md) for HTML, JavaScript, and option-array examples; [Layout brand](layout-brand.md) documents legacy dark-asset compatibility.
+Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Layout brand](layout-brand) documents legacy dark-asset compatibility.
 
 ## Foundations
 
-- [Icon](icon.md)
-- [Text](text.md)
-- [Theme switch](theme-switch.md)
-- [Title](title.md)
-- [Card](card.md)
-- [Project card](project-card.md)
-- [Workspace card](workspace-card.md)
-- [Folder card](folder-card.md)
-- [Code](code.md)
-- [Blockquote](blockquote.md)
-- [Markdown](markdown.md)
+- [Icon](icon)
+- [Text](text)
+- [Theme switch](theme-switch)
+- [Title](title)
+- [Card](card)
+- [Project card](project-card)
+- [Workspace card](workspace-card)
+- [Folder card](folder-card)
+- [Code](code)
+- [Blockquote](blockquote)
+- [Markdown](markdown)
 
 ## Forms
 
-- [Input](input.md)
-- [Checkbox](checkbox.md)
-- [Radio](radio.md)
-- [Range](range.md)
-- [Segmented control](segmented-control.md)
-- [Select](select.md)
-- [Phone input](phone-input.md)
-- [File upload](file-upload.md)
-- [Code editor](code-editor.md)
-- [WYSIWYG](wysiwyg.md)
-- [Color picker](color-picker.md)
-- [Date picker](date-picker.md)
-- [Date and time picker](datetime-picker.md)
-- [Time picker](time-picker.md)
+- [Input](input)
+- [Checkbox](checkbox)
+- [Radio](radio)
+- [Range](range)
+- [Segmented control](segmented-control)
+- [Select](select)
+- [Phone input](phone-input)
+- [File upload](file-upload)
+- [Code editor](code-editor)
+- [WYSIWYG](wysiwyg)
+- [Color picker](color-picker)
+- [Date picker](date-picker)
+- [Date and time picker](datetime-picker)
+- [Time picker](time-picker)
 
 ## Actions and feedback
 
-- [Button](button.md)
-- [Split button](split-button.md)
-- [File card](file-card.md)
-- [Tooltip](tooltip.md)
-- [Menu](menu.md)
-- [Profile](profile.md)
-- [Modal](modal.md)
-- [Drawer](drawer.md)
-- [Toast](toast.md)
-- [Chat message](chat-message.md)
-- [Chat context](chat-context.md)
-- [Thought train](thought-train.md)
-- [Badge](badge.md)
-- [Empty state](empty-state.md)
+- [Button](button)
+- [Split button](split-button)
+- [File card](file-card)
+- [Tooltip](tooltip)
+- [Menu](menu)
+- [Profile](profile)
+- [Modal](modal)
+- [Drawer](drawer)
+- [Toast](toast)
+- [Chat message](chat-message)
+- [Chat context](chat-context)
+- [Thought train](thought-train)
+- [Badge](badge)
+- [Empty state](empty-state)
+- [Empty illustration](empty-illustration)
 
 ## Navigation
 
-- [Sidebar](sidebar.md)
-- [Sidebar toggle](sidebar-toggle.md)
-- [Layout brand](layout-brand.md)
-- [Sidebar chapter](sidebar-chapter.md)
-- [Sidebar button](sidebar-button.md)
-- [Sidebar group](sidebar-group.md)
-- [Top bar](topbar.md)
+- [Sidebar](sidebar)
+- [Sidebar toggle](sidebar-toggle)
+- [Layout brand](layout-brand)
+- [Sidebar chapter](sidebar-chapter)
+- [Sidebar button](sidebar-button)
+- [Sidebar group](sidebar-group)
+- [Top bar](topbar)
 
 ## Patterns
 
-- [Page layout](page-layout.md)
-- [Workspaces](workspaces.md)
-- [Chats](chats.md)
-- [File system](file-system.md)
-- [Forms](forms.md)
+- [Page layout](page-layout)
+- [Workspaces](workspaces)
+- [Chats](chats)
+- [File system](file-system)
+- [Forms](forms)
 
 ## Data display
 
-- [Collection](collection.md)
-- [List header](list-header.md)
-- [List row](list-row.md)
-- [Tree item](tree-item.md)
+- [Collection](collection)
+- [List header](list-header)
+- [List row](list-row)
+- [Tree item](tree-item)
 
 Browse the page-like component sections in [`examples/index.html`](../examples/index.html).
 
-The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon.md#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile.md) support circular image avatars as well as initials.
+The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
 
-- [Breadcrumbs](breadcrumbs.md)
-- [Navigation tabs](nav-tabs.md)
-- [Multi-scope navigation pattern](multi-scope-navigation.md)
+- [Breadcrumbs](breadcrumbs)
+- [Navigation tabs](nav-tabs)
+- [Multi-scope navigation pattern](multi-scope-navigation)
 
-- [Comment](comment.md)
-- [Reactions](reactions.md)
-- [Comments pattern](comments.md)
+- [Comment](comment)
+- [Reactions](reactions)
+- [Comments pattern](comments)
