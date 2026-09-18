@@ -57,6 +57,8 @@
 
 ## Navigation
 
+- [Pagination](pagination)
+
 - [Sidebar](sidebar)
 - [Sidebar toggle](sidebar-toggle)
 - [Layout brand](layout-brand)

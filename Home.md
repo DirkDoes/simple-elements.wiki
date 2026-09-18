@@ -69,6 +69,8 @@ Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground c
 
 ## Navigation
 
+- [Pagination](pagination)
+
 - [Sidebar](sidebar)
 - [Sidebar toggle](sidebar-toggle)
 - [Layout brand](layout-brand)
