@@ -39,6 +39,9 @@
 
 ## Actions and feedback
 
+- [Spinner](spinner)
+- [Progress ring](progress-ring)
+
 - [Button](button)
 - [Split button](split-button)
 - [File card](file-card)

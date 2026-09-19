@@ -51,6 +51,9 @@ Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground c
 
 ## Actions and feedback
 
+- [Spinner](spinner)
+- [Progress ring](progress-ring)
+
 - [Button](button)
 - [Split button](split-button)
 - [File card](file-card)
@@ -96,7 +99,7 @@ Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground c
 
 Browse the page-like component sections in [`examples/index.html`](../examples/index.html).
 
-The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
+The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon.md#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
 
 - [Breadcrumbs](breadcrumbs)
 - [Navigation tabs](nav-tabs)
