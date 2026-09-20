@@ -47,6 +47,7 @@
 - [File card](file-card)
 - [Tooltip](tooltip)
 - [Menu](menu)
+- [Popover](popover)
 - [Profile](profile)
 - [Modal](modal)
 - [Drawer](drawer)

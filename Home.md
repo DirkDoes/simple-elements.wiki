@@ -59,6 +59,7 @@ Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground c
 - [File card](file-card)
 - [Tooltip](tooltip)
 - [Menu](menu)
+- [Popover](popover)
 - [Profile](profile)
 - [Modal](modal)
 - [Drawer](drawer)
