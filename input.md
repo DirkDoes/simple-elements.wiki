@@ -17,4 +17,8 @@ customElements.get('se-input').defaultsFor('email');
 // { placeholder: 'you@example.com', icon: 'mail' }
 ```
 
-Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon.md).
+Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon).
+
+`size="normal"` is the default field density; use `size="small"` for compact controls. For textareas this also reduces line height and minimum height.
+
+Use `aria-label` to name an input without a visible label, for example an editable cell under a named column.
