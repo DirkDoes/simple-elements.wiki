@@ -81,6 +81,7 @@
 ## Data display
 
 - [Collection](collection)
+- [Collapsible](collapsible)
 - [List header](list-header)
 - [List row](list-row)
 - [Tree item](tree-item)
