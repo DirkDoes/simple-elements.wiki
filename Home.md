@@ -16,7 +16,9 @@ Studio and Edge are optional visual themes, each with light and dark modes. Impo
 
 - [Visual themes, color modes, and brand colors](theme)
 
-Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Layout brand](layout-brand) documents legacy dark-asset compatibility.
+Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Layout brand](layout-brand) uses the same icon object for full and compact artwork.
+
+Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for renamed attributes and the new child regions.
 
 ## Foundations
 

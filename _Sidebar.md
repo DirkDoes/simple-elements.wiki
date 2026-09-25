@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Live showcase](https://dirkdoes.github.io/simple-elements/examples/)
+- [v0.15.0 migration](migration-0.15.0)
 
 ## Foundations
 
