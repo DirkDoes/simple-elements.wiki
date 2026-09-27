@@ -14,6 +14,8 @@
 - [Project card](project-card)
 - [Folder card](folder-card)
 - [Code](code)
+- [Diff](diff)
+- [Diff value](diff-value)
 - [Blockquote](blockquote)
 - [Markdown](markdown)
 
@@ -78,6 +80,7 @@
 - [Chats](chats)
 - [File system](file-system)
 - [Forms](forms)
+- [Diffs](diffs)
 
 ## Data display
 

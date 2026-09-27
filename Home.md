@@ -12,6 +12,8 @@ Flat is the default visual theme. Use `data-se-theme="clean"` for Clean, or foll
 
 Studio and Edge are optional visual themes, each with light and dark modes. Import only the optional theme stylesheets your app uses; see the guide below for single-theme and all-four setups.
 
+v0.16.0 adds code and value comparisons, optional diff-value actions, and patch highlighting in the existing code components. See [Diff](diff), [Diff value](diff-value), and the [Diffs pattern](diffs). Existing component markup remains valid.
+
 ## Theming
 
 - [Visual themes, color modes, and brand colors](theme)
@@ -31,6 +33,8 @@ Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for
 - [Workspace card](workspace-card)
 - [Folder card](folder-card)
 - [Code](code)
+- [Diff](diff)
+- [Diff value](diff-value)
 - [Blockquote](blockquote)
 - [Markdown](markdown)
 
@@ -92,17 +96,19 @@ Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for
 - [Chats](chats)
 - [File system](file-system)
 - [Forms](forms)
+- [Diff designs](diffs)
 
 ## Data display
 
 - [Collection](collection)
+- [Collapsible](collapsible)
 - [List header](list-header)
 - [List row](list-row)
 - [Tree item](tree-item)
 
-Browse the page-like component sections in [`examples/index.html`](../examples/index.html).
+Browse the page-like component sections in [`examples/index.html`](https://dirkdoes.github.io/simple-elements/examples/).
 
-The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon.md#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
+The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
 
 - [Breadcrumbs](breadcrumbs)
 - [Navigation tabs](nav-tabs)
