@@ -14,7 +14,7 @@ Studio and Edge are optional visual themes, each with light and dark modes. Impo
 
 v0.16.0 adds code and value comparisons, optional diff-value actions, and patch highlighting in the existing code components. See [Diff](diff), [Diff value](diff-value), and the [Diffs pattern](diffs). Existing component markup remains valid.
 
-## Theming
+v0.16.1 lets trailing navigation controls open menus and popovers without tab-row scrollbars. Split-button menus close on outside click or Escape. See [Navigation tabs](nav-tabs) and [Split button](split-button).\n\n## Theming
 
 - [Visual themes, color modes, and brand colors](theme)
 
