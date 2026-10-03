@@ -18,6 +18,8 @@ v0.16.1 lets trailing navigation controls open menus and popovers without tab-ro
 
 v0.16.2 adds completion suggestions to text fields and editors. See [Complex input](complex-input) for keyboard controls, filtered examples, and asynchronous loading.
 
+v0.16.3 restores completion menus when an initialized input or editor is moved in the DOM. The [Complex input](complex-input) API is unchanged.
+
 ## Theming
 
 - [Visual themes, color modes, and brand colors](theme)
