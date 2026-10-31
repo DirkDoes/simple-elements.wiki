@@ -12,7 +12,7 @@ Flat is the default visual theme. Use `data-se-theme="clean"` for Clean, or foll
 
 Studio and Edge are optional visual themes, each with light and dark modes. Import only the optional theme stylesheets your app uses; see the guide below for single-theme and all-four setups.
 
-v0.16.0 adds code and value comparisons, optional diff-value actions, and patch highlighting in the existing code components. See [Diff](diff), [Diff value](diff-value), and the [Diffs pattern](diffs). Existing component markup remains valid.
+v0.17.0 moves application layout into native HTML and CSS, with reusable navigation, panel toggles, and resize handles. This is a breaking change: read the [v0.17.0 migration guide](layout-migration) and the seven [Page Layout examples](page-layout) before upgrading.
 
 v0.16.1 lets trailing navigation controls open menus and popovers without tab-row scrollbars. Split-button menus close on outside click or Escape. See [Navigation tabs](nav-tabs) and [Split button](split-button).
 
@@ -24,7 +24,7 @@ v0.16.3 restores completion menus when an initialized input or editor is moved i
 
 - [Visual themes, color modes, and brand colors](theme)
 
-Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Layout brand](layout-brand) uses the same icon object for full and compact artwork.
+Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Brand](brand) uses the same icon object for full and compact artwork.
 
 Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for renamed attributes and the new child regions.
 
@@ -82,24 +82,27 @@ Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for
 - [Badge](badge)
 - [Empty state](empty-state)
 - [Empty illustration](empty-illustration)
+- [Comment](comment)
+- [Reactions](reactions)
 
 ## Navigation
 
 - [Pagination](pagination)
-
-- [Sidebar](sidebar)
-- [Sidebar toggle](sidebar-toggle)
-- [Layout brand](layout-brand)
-- [Sidebar chapter](sidebar-chapter)
-- [Sidebar button](sidebar-button)
-- [Sidebar group](sidebar-group)
-- [Top bar](topbar)
+- [Breadcrumbs](breadcrumbs)
+- [Navigation tabs](nav-tabs)
+- [Brand](brand)
+- [Navigation section](nav-section)
+- [Navigation item](nav-item)
+- [Navigation group](nav-group)
+- [Panel toggle](panel-toggle)
+- [Resize handle](resize-handle)
 
 ## Patterns
 
 - [Complex input and completions](complex-input)
 - [Page layout](page-layout)
-- [Workspaces](workspaces)
+- [v0.17.0 layout migration](layout-migration)
+- [Comments](comments)
 - [Chats](chats)
 - [File system](file-system)
 - [Forms](forms)
@@ -116,11 +119,3 @@ Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for
 Browse the page-like component sections in [`examples/index.html`](https://dirkdoes.github.io/simple-elements/examples/).
 
 The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
-
-- [Breadcrumbs](breadcrumbs)
-- [Navigation tabs](nav-tabs)
-- [Multi-scope navigation pattern](multi-scope-navigation)
-
-- [Comment](comment)
-- [Reactions](reactions)
-- [Comments pattern](comments)

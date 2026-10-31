@@ -8,4 +8,4 @@ Shows a connected thought or reasoning step with an icon. Add `collapsible` to m
 
 Use `variant` to change the marker color and `icon` to change its symbol.
 
-Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon.md).
+Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon).

@@ -1,6 +1,6 @@
 # Popover
 
-A reusable, non-modal panel for custom controls. Use it for filters or supporting forms; keep [Menu](menu.md) for predefined action lists.
+A reusable, non-modal panel for custom controls. Use it for filters or supporting forms; keep [Menu](menu) for predefined action lists.
 
 ```html
 <se-popover label="Filter files" icon="funnel" icon-only>

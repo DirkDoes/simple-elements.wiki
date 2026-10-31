@@ -8,7 +8,7 @@
 
 Use `tone="brand"` (default), `gray`, `success`, `warning`, `error`, `info`, or `important` to color the leading icon treatment.
 
-Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon.md).
+Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon).
 
 Set `error="Upload failed"` to replace the subtitle with the error message, switch the icon to the error tone, and show a red outline that wins over hover and focus. Removing `error` restores `subtitle` and `tone`. Flat retains a visible card outline.
 

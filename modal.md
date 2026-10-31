@@ -27,4 +27,4 @@ modal.addEventListener('confirm', async (event) => {
 });
 ```
 
-Icon inputs accept Lucide names, asset URLs, and the shared [icon configuration object](icon.md). Select and menu popups appear above the modal footer and scroll area. The visible title does not create a native browser hover tooltip.
+Icon inputs accept Lucide names, asset URLs, and the shared [icon configuration object](icon). Select and menu popups appear above the modal footer and scroll area. The visible title does not create a native browser hover tooltip.

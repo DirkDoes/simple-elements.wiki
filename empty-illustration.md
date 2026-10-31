@@ -48,7 +48,7 @@ Use short labels that fit the artwork. This is separate from the optional title 
 
 ## Brand and theme
 
-Use the existing [theme API](theme.md). Artwork colors update immediately through CSS, without recreating the element:
+Use the existing [theme API](theme). Artwork colors update immediately through CSS, without recreating the element:
 
 ```js
 SimpleElements.setBrandTheme({ primary: '#7c3aed' });

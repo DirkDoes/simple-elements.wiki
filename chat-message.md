@@ -8,4 +8,4 @@ Renders sent and received HTML messages. Set the message as child HTML or with t
 
 Set `icon` or `initials` to customize the profile picture. When both are present, `initials` wins.
 
-Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon.md).
+Icon inputs support Lucide names, asset URLs, and the shared [icon configuration object](icon).

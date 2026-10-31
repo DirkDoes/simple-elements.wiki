@@ -2,7 +2,12 @@
 
 - [Home](Home)
 - [Live showcase](https://dirkdoes.github.io/simple-elements/examples/)
+- [v0.17.0 migration](layout-migration)
 - [v0.15.0 migration](migration-0.15.0)
+
+## Theming
+
+- [Visual themes, color modes, and brand colors](theme)
 
 ## Foundations
 
@@ -12,16 +17,13 @@
 - [Title](title)
 - [Card](card)
 - [Project card](project-card)
+- [Workspace card](workspace-card)
 - [Folder card](folder-card)
 - [Code](code)
 - [Diff](diff)
 - [Diff value](diff-value)
 - [Blockquote](blockquote)
 - [Markdown](markdown)
-
-## Theming
-
-- [Themes and brand colors](theme)
 
 ## Forms
 
@@ -44,7 +46,6 @@
 
 - [Spinner](spinner)
 - [Progress ring](progress-ring)
-
 - [Button](button)
 - [Split button](split-button)
 - [File card](file-card)
@@ -61,26 +62,31 @@
 - [Badge](badge)
 - [Empty state](empty-state)
 - [Empty illustration](empty-illustration)
+- [Comment](comment)
+- [Reactions](reactions)
 
 ## Navigation
 
 - [Pagination](pagination)
-
-- [Sidebar](sidebar)
-- [Sidebar toggle](sidebar-toggle)
-- [Layout brand](layout-brand)
-- [Sidebar chapter](sidebar-chapter)
-- [Sidebar button](sidebar-button)
-- [Sidebar group](sidebar-group)
-- [Top bar](topbar)
+- [Breadcrumbs](breadcrumbs)
+- [Navigation tabs](nav-tabs)
+- [Brand](brand)
+- [Navigation section](nav-section)
+- [Navigation item](nav-item)
+- [Navigation group](nav-group)
+- [Panel toggle](panel-toggle)
+- [Resize handle](resize-handle)
 
 ## Patterns
 
+- [Complex input and completions](complex-input)
 - [Page layout](page-layout)
+- [v0.17.0 layout migration](layout-migration)
+- [Comments](comments)
 - [Chats](chats)
 - [File system](file-system)
 - [Forms](forms)
-- [Diffs](diffs)
+- [Diff designs](diffs)
 
 ## Data display
 
