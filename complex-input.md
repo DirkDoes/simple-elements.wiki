@@ -1,6 +1,6 @@
 # Complex input
 
-The [Complex input pattern](https://dirkdoes.github.io/simple-elements/examples/#complex-input) demonstrates suggestions in `se-input` (including `type="textarea"`), `se-code-editor`, and `se-wysiwyg`.
+The [Complex input pattern](../examples/index.html#complex-input) demonstrates suggestions in `se-input` (including `type="textarea"`), `se-code-editor`, and `se-wysiwyg`.
 
 Its first example offers underscore-separated mentions after `@` and filters them as you type, so `@al` still offers `alex_morgan`. The second offers functions and variables while typing a new code token, without requiring a special trigger character. These rules belong to the demo application; the components accept suggestions whenever they are supplied.
 

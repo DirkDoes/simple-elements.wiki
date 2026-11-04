@@ -2,83 +2,82 @@
 
 - [Home](Home)
 - [Live showcase](https://dirkdoes.github.io/simple-elements/examples/)
-- [v0.17.0 migration](layout-migration)
-- [v0.15.0 migration](migration-0.15.0)
+- [v0.18.0 migration](migration-0.18.0)
 
 ## Theming
-
 - [Visual themes, color modes, and brand colors](theme)
-
-## Foundations
-
-- [Icon](icon)
-- [Text](text)
-- [Theme switch](theme-switch)
-- [Title](title)
-- [Card](card)
-- [Project card](project-card)
-- [Workspace card](workspace-card)
-- [Folder card](folder-card)
-- [Code](code)
-- [Diff](diff)
-- [Diff value](diff-value)
-- [Blockquote](blockquote)
-- [Markdown](markdown)
-
-## Forms
-
+## Actions & controls
+- [Button](button)
+- [Split Button](split-button)
+- [Segmented Control](segmented-control)
+- [Theme Switch](theme-switch)
+## Navigation
+- [Breadcrumbs](breadcrumbs)
+- [Nav Item](nav-item)
+- [Nav Tab](nav-tab)
+- [Nav Section](nav-section)
+- [Nav Group](nav-group)
+- [Pagination](pagination)
+## Identity
+- [Avatar](avatar)
+- [Profile](profile)
+- [Brand](brand)
+## Inputs & editors
 - [Input](input)
 - [Checkbox](checkbox)
 - [Radio](radio)
-- [Range](range)
-- [Segmented control](segmented-control)
 - [Select](select)
-- [Phone input](phone-input)
-- [File upload](file-upload)
-- [Code editor](code-editor)
+- [Range](range)
+- [Phone Input](phone-input)
+- [Color Picker](color-picker)
+- [Date Picker](date-picker)
+- [Time Picker](time-picker)
+- [Datetime Picker](datetime-picker)
+- [File Upload](file-upload)
+- [Code Editor](code-editor)
 - [WYSIWYG](wysiwyg)
-- [Color picker](color-picker)
-- [Date picker](date-picker)
-- [Date and time picker](datetime-picker)
-- [Time picker](time-picker)
-
-## Actions and feedback
-
-- [Spinner](spinner)
-- [Progress ring](progress-ring)
-- [Button](button)
-- [Split button](split-button)
-- [File card](file-card)
-- [Tooltip](tooltip)
-- [Menu](menu)
-- [Popover](popover)
-- [Profile](profile)
-- [Modal](modal)
+## Content & typography
+- [Title](title)
+- [Text](text)
+- [Icon](icon)
+- [Markdown](markdown)
+- [Blockquote](blockquote)
+- [Code](code)
+- [Diff](diff)
+- [Diff Value](diff-value)
+## Containers & collections
+- [Card](card)
+- [Collapsible](collapsible)
+- [Collection](collection)
+- [List Header](list-header)
+- [List Row](list-row)
+- [Tree Item](tree-item)
+- [File Card](file-card)
+- [Folder Card](folder-card)
+- [Project Card](project-card)
+- [Workspace Card](workspace-card)
+## Panels & overlays
+- [Panel Toggle](panel-toggle)
+- [Resize Handle](resize-handle)
 - [Drawer](drawer)
-- [Toast](toast)
-- [Chat message](chat-message)
-- [Chat context](chat-context)
-- [Thought train](thought-train)
+- [Modal](modal)
+- [Popover](popover)
+- [Menu](menu)
+- [Tooltip](tooltip)
+## Status & feedback
 - [Badge](badge)
-- [Empty state](empty-state)
-- [Empty illustration](empty-illustration)
+- [Spinner](spinner)
+- [Progress Ring](progress-ring)
+- [Toast](toast)
+- [Empty State](empty-state)
+- [Empty Illustration](empty-illustration)
+## Conversation
 - [Comment](comment)
 - [Reactions](reactions)
-
-## Navigation
-
-- [Pagination](pagination)
-- [Breadcrumbs](breadcrumbs)
-- [Navigation tabs](nav-tabs)
-- [Brand](brand)
-- [Navigation section](nav-section)
-- [Navigation item](nav-item)
-- [Navigation group](nav-group)
-- [Panel toggle](panel-toggle)
-- [Resize handle](resize-handle)
-
+- [Chat Message](chat-message)
+- [Chat Context](chat-context)
+- [Thought Train](thought-train)
 ## Patterns
-
 - [Complex input and completions](complex-input)
 - [Page layout](page-layout)
 - [v0.17.0 layout migration](layout-migration)
@@ -87,11 +86,10 @@
 - [File system](file-system)
 - [Forms](forms)
 - [Diff designs](diffs)
-
-## Data display
-
-- [Collection](collection)
-- [Collapsible](collapsible)
-- [List header](list-header)
-- [List row](list-row)
-- [Tree item](tree-item)
+## Media
+- [Media Player](media-player)
+- [Playing Card](playing-card)
+- [Timeline](timeline)
+- [Timeline Range](timeline-range)
+- [Timeline Marker](timeline-marker)
+- [Timeline examples](timelines)

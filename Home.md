@@ -1,5 +1,7 @@
 # Simple Elements
 
+Version 0.18.0 adds avatars and media components and contains breaking navigation and theme changes. Read the [v0.18.0 migration guide](migration-0.18.0.
+
 Install directly from GitHub:
 
 ```sh
@@ -10,15 +12,9 @@ Then import `simple-elements` and its precompiled `simple-elements/styles.css`, 
 
 Flat is the default visual theme. Use `data-se-theme="clean"` for Clean, or follow the theme guide for a Clean-only stylesheet and user preferences.
 
-Studio and Edge are optional visual themes, each with light and dark modes. Import only the optional theme stylesheets your app uses; see the guide below for single-theme and all-four setups.
+Edge is an optional visual theme with light and dark modes. Import its stylesheet if your app uses it; see the guide below for single-theme and all-three setups.
 
 v0.17.0 moves application layout into native HTML and CSS, with reusable navigation, panel toggles, and resize handles. This is a breaking change: read the [v0.17.0 migration guide](layout-migration) and the seven [Page Layout examples](page-layout) before upgrading.
-
-v0.16.1 lets trailing navigation controls open menus and popovers without tab-row scrollbars. Split-button menus close on outside click or Escape. See [Navigation tabs](nav-tabs) and [Split button](split-button).
-
-v0.16.2 adds completion suggestions to text fields and editors. See [Complex input](complex-input) for keyboard controls, filtered examples, and asynchronous loading.
-
-v0.16.3 restores completion menus when an initialized input or editor is moved in the DOM. The [Complex input](complex-input) API is unchanged.
 
 ## Theming
 
@@ -26,76 +22,96 @@ v0.16.3 restores completion menus when an initialized input or editor is moved i
 
 Icon inputs accept Lucide names, asset URLs, or a shared light/dark foreground configuration with color-preservation flags. See [Icons](icon) for HTML, JavaScript, and option-array examples; [Brand](brand) uses the same icon object for full and compact artwork.
 
-Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for renamed attributes and the new child regions.
+Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0 for renamed attributes and the new child regions.
 
-## Foundations
+## Actions & controls
 
-- [Icon](icon)
-- [Text](text)
-- [Theme switch](theme-switch)
-- [Title](title)
-- [Card](card)
-- [Project card](project-card)
-- [Workspace card](workspace-card)
-- [Folder card](folder-card)
-- [Code](code)
-- [Diff](diff)
-- [Diff value](diff-value)
-- [Blockquote](blockquote)
-- [Markdown](markdown)
+- [Button](button)
+- [Split Button](split-button)
+- [Segmented Control](segmented-control)
+- [Theme Switch](theme-switch)
 
-## Forms
+## Navigation
+
+- [Breadcrumbs](breadcrumbs)
+- [Nav Item](nav-item)
+- [Nav Tab](nav-tab)
+- [Nav Section](nav-section)
+- [Nav Group](nav-group)
+- [Pagination](pagination)
+
+## Identity
+
+- [Avatar](avatar)
+- [Profile](profile)
+- [Brand](brand)
+
+## Inputs & editors
 
 - [Input](input)
 - [Checkbox](checkbox)
 - [Radio](radio)
-- [Range](range)
-- [Segmented control](segmented-control)
 - [Select](select)
-- [Phone input](phone-input)
-- [File upload](file-upload)
-- [Code editor](code-editor)
+- [Range](range)
+- [Phone Input](phone-input)
+- [Color Picker](color-picker)
+- [Date Picker](date-picker)
+- [Time Picker](time-picker)
+- [Datetime Picker](datetime-picker)
+- [File Upload](file-upload)
+- [Code Editor](code-editor)
 - [WYSIWYG](wysiwyg)
-- [Color picker](color-picker)
-- [Date picker](date-picker)
-- [Date and time picker](datetime-picker)
-- [Time picker](time-picker)
 
-## Actions and feedback
+## Content & typography
 
-- [Spinner](spinner)
-- [Progress ring](progress-ring)
+- [Title](title)
+- [Text](text)
+- [Icon](icon)
+- [Markdown](markdown)
+- [Blockquote](blockquote)
+- [Code](code)
+- [Diff](diff)
+- [Diff Value](diff-value)
 
-- [Button](button)
-- [Split button](split-button)
-- [File card](file-card)
-- [Tooltip](tooltip)
-- [Menu](menu)
-- [Popover](popover)
-- [Profile](profile)
-- [Modal](modal)
+## Containers & collections
+
+- [Card](card)
+- [Collapsible](collapsible)
+- [Collection](collection)
+- [List Header](list-header)
+- [List Row](list-row)
+- [Tree Item](tree-item)
+- [File Card](file-card)
+- [Folder Card](folder-card)
+- [Project Card](project-card)
+- [Workspace Card](workspace-card)
+
+## Panels & overlays
+
+- [Panel Toggle](panel-toggle)
+- [Resize Handle](resize-handle)
 - [Drawer](drawer)
-- [Toast](toast)
-- [Chat message](chat-message)
-- [Chat context](chat-context)
-- [Thought train](thought-train)
+- [Modal](modal)
+- [Popover](popover)
+- [Menu](menu)
+- [Tooltip](tooltip)
+
+## Status & feedback
+
 - [Badge](badge)
-- [Empty state](empty-state)
-- [Empty illustration](empty-illustration)
+- [Spinner](spinner)
+- [Progress Ring](progress-ring)
+- [Toast](toast)
+- [Empty State](empty-state)
+- [Empty Illustration](empty-illustration)
+
+## Conversation
+
 - [Comment](comment)
 - [Reactions](reactions)
-
-## Navigation
-
-- [Pagination](pagination)
-- [Breadcrumbs](breadcrumbs)
-- [Navigation tabs](nav-tabs)
-- [Brand](brand)
-- [Navigation section](nav-section)
-- [Navigation item](nav-item)
-- [Navigation group](nav-group)
-- [Panel toggle](panel-toggle)
-- [Resize handle](resize-handle)
+- [Chat Message](chat-message)
+- [Chat Context](chat-context)
+- [Thought Train](thought-train)
 
 ## Patterns
 
@@ -108,14 +124,17 @@ Upgrading from v0.14.6? Read the [v0.15.0 migration guide](migration-0.15.0) for
 - [Forms](forms)
 - [Diff designs](diffs)
 
-## Data display
-
-- [Collection](collection)
-- [Collapsible](collapsible)
-- [List header](list-header)
-- [List row](list-row)
-- [Tree item](tree-item)
-
 Browse the page-like component sections in [`examples/index.html`](https://dirkdoes.github.io/simple-elements/examples/).
 
-The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Profiles](profile) support circular image avatars as well as initials.
+The showcase’s **Patterns → Icon gallery** lists the 147 default icon names with tooltips and click-to-copy. The [icon guide](icon#default-and-full-lucide-sets) explains optional full-pack loading and individual registration. [Avatars](avatar) provide shared identity pictures for profiles, comments, and messages.
+
+## Media
+
+- [Media Player](media-player)
+
+- [Playing Card](playing-card)
+
+- [Timeline](timeline)
+- [Timeline Range](timeline-range)
+- [Timeline Marker](timeline-marker)
+- [Timeline examples](timelines)
